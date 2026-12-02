@@ -52,14 +52,14 @@ workflows:
           generate_changelog: true
 
       - greenzie/debian_deploy_experimental_ssh:
-          name: "deploy_all_experimental"
+          name: "deploy_all_greenzie"
           context: GREENZIE
           requires:
             - amd_debian_build
             - arm64_debian_build
 
       - greenzie/debian_deploy_experimental_ssh:
-          name: "deploy_all_public_experimental"
+          name: "deploy_to_public_experimental"
           context: GREENZIE
           repo_name: experimental-greenzie-public-focal-main
           channel: greenzie-public-experimental
@@ -68,7 +68,7 @@ workflows:
             - arm64_debian_build
 
       - greenzie/debian_deploy_experimental_ssh:
-          name: "deploy_secondary_experimental"
+          name: "deploy_to_secondary_experimental"
           context: GREENZIE
           aptly_server: secondary
           requires:
