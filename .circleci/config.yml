@@ -1,9 +1,7 @@
 version: 2.1
 
 orbs:
-  # TEMP for sc-52558 testing: pin to the dev label with the "secondary" alias support.
-  # Revert to a real pinned release once the orb change is promoted.
-  greenzie: greenzie/build_and_publish_debs@dev:sc-52558
+  greenzie: greenzie/build_and_publish_debs@0.5.0
 
 parameters:
   manual_deploy:
